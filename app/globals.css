@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #F7F4EE;
+    color: #282720;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #F7F4EE;
+    color: #282720;
+    font-family: var(--font-manrope), system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-cormorant), Georgia, serif;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+
+  ::selection {
+    background-color: #A77C5B;
+    color: #F7F4EE;
+  }
+}
+
+@layer components {
+  .container-luxury {
+    @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-16;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24 lg:py-28;
+  }
+
+  .eyebrow {
+    @apply font-sans text-[11px] font-medium uppercase tracking-[0.2em] text-taupe;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2.5 bg-charcoal px-7 py-3.5 font-sans text-[12px] font-medium uppercase tracking-[0.16em] text-ivory transition-all duration-300 hover:bg-terracotta-dark disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2.5 border border-charcoal bg-transparent px-7 py-3.5 font-sans text-[12px] font-medium uppercase tracking-[0.16em] text-charcoal transition-all duration-300 hover:bg-charcoal hover:text-ivory disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-terracotta {
+    @apply inline-flex items-center justify-center gap-2.5 bg-terracotta px-7 py-3.5 font-sans text-[12px] font-medium uppercase tracking-[0.16em] text-ivory transition-all duration-300 hover:bg-terracotta-dark disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 font-sans text-[12px] font-medium uppercase tracking-[0.14em] text-charcoal underline decoration-sand underline-offset-4 transition-colors duration-200 hover:text-terracotta-dark hover:decoration-terracotta;
+  }
+
+  .input-luxury {
+    @apply w-full border border-border bg-cream px-4 py-3 font-sans text-sm text-charcoal placeholder:text-taupe-light focus:border-charcoal focus:outline-none transition-colors duration-200;
+  }
+
+  .label-luxury {
+    @apply mb-1.5 block font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-taupe;
+  }
+
+  .editorial-divider {
+    @apply h-px w-full bg-border;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F7F4EE;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D2C3AE;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A77C5B;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
